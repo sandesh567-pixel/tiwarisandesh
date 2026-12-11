@@ -4,11 +4,11 @@ import { Briefcase, MapPin, Calendar } from "lucide-react";
 
 const items = [
   {
-    title: "IT Support / Computer Technician",
-    company: "A2Z Computer",
+    title: "IT Support Specialist",
+    company: "A2Z IT Care",
     employment: "Full-time",
-    location: "Kathmandu, Bāgmatī, Nepal",
-    duration: "Mar 2026 – Aug 2026 · 6 mos",
+    location: "Sarswatinagar,Chabahil,Kathmandu",
+    duration: "Jan 2026 – Present",
     description:
       "Provided hands-on IT support and computer troubleshooting, assisting with hardware maintenance, Windows installation and configuration, LAN and IP configuration, software setup, and common technical issues.",
     tags: [
@@ -23,7 +23,7 @@ const items = [
     company: "MaxPro Computer Institute",
     employment: "Full-time",
     location: "Kathmandu, Bāgmatī, Nepal",
-    duration: "Nov 2024 – Feb 2026 · 1 yr 4 mos",
+    duration: "Nov 2024 – Dec 2025 · 1 yr 2 mos",
     description:
       "Completed practical training in computer hardware and networking, including hardware troubleshooting, Windows and Linux installation, LAN and IP configuration, Ethernet cabling, network troubleshooting, and basic router and switch configuration.",
     tags: [
