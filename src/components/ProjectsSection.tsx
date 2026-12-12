@@ -23,6 +23,20 @@ const projects = [
     ],
   },
   {
+    title: "Sports Zone — Sports E-Commerce Website",
+    desc: "Responsive sports e-commerce front end with a video hero, animated text banner, new arrivals, boots and balls sections, a shop page with product listing, and a login page. Based on a student project and extended with my own upgrades.",
+    tech: ["React", "Vite", "Tailwind CSS", "React Router"],
+    github: "https://github.com/sandesh567-pixel/sports-zone",
+    color: "from-accent to-accent/50",
+    slides: [
+      { src: "/sports-zone/home.jpg", caption: "Home page" },
+      { src: "/sports-zone/new-arrivals.jpg", caption: "New arrivals" },
+      { src: "/sports-zone/boots-balls.jpg", caption: "Boots and balls collections" },
+      { src: "/sports-zone/shop.jpg", caption: "Shop page" },
+      { src: "/sports-zone/login.jpg", caption: "Login page" },
+    ],
+  },
+  {
     title: "Network Design — Cisco Packet Tracer",
     desc: "Created multiple network topologies including routers, switches, and subnetting.",
     tech: ["Cisco", "Networking", "Subnetting"],
